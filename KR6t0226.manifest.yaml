@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0226/v1
+canonical_location: https://kanripo.org/bkk/KR6t0226/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0226_001.yaml, hash: 'sha256:5fcbccd7bb2dc92cbb728eb246a8a45cfb864e27d9d079372f30b6558cd9ac64'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0226_001.markers.yaml, hash: 'sha256:14e92b48c9e5a6602d391d241c19814b8fa38c95ff735871f1e3e31e55445831'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 9268
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0226_T_001-0035b16.h.1
+    span:
+    - body
+    - 0
+    - 9268
+  label: 心月輪祕釋
+  type: section
+  level: 2
+metadata:
+  title: 心月輪祕釋
+  identifiers:
+    krp: KR6t0226
+    canon: T
+    vol: '79'
+    'no': '2520'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0226.xml
+  edition:
+    short: bkk
+hash: sha256:0e02005342997ec841fa0c3eb51679d5e10ee473aafe3e4f5dc21945f685d83c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
